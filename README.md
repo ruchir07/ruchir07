@@ -170,6 +170,7 @@ https://github.com/ruchir07/Product-Inventory-System-SF/tree/main
 
 [21] CC- Develop an console based Apex program that sends an email notification to a specified email address using Salesforce email services.The program should define the recipient email, subject, and message body, and send the email using the built-in messaging class. (with /without Attachment)
 https://github.com/4SNA/apex-console-email-sender
+https://github.com/ruchir07/apex-console-email-sender
 
 [22] CC- Develop an Apex program that sends an email notification to a specified email address using Salesforce email services. The program should define the recipient email, subject, and message body, and send the email (with /without Attachment) using the built-in messaging class. Give the appropriate message on invalid email id (with frontend using visualforce pages)
 https://github.com/4SNA/salesforce-email-notification
